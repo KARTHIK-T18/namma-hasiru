@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1F8E9">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Photo preview -->
+        <ImageView
+            android:id="@+id/ivPlantPhoto"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:scaleType="centerCrop"
+            android:background="#C8E6C9"
+            android:contentDescription="Plant photo"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnTakePhoto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📷 Take Photo"
+            android:backgroundTint="#388E3C"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Species name -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Species Name"
+            android:textStyle="bold"
+            android:textColor="#1B5E20" />
+
+        <EditText
+            android:id="@+id/etSpeciesName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g. Neem, Peepal, Banyan"
+            android:inputType="textCapWords"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- GPS location -->
+        <TextView
+            android:id="@+id/tvLocation"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="GPS: Not yet fetched"
+            android:textColor="#555555"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnGetLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📍 Get GPS Location"
+            android:backgroundTint="#558B2F"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Status spinner -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Plant Status"
+            android:textStyle="bold"
+            android:textColor="#1B5E20" />
+
+        <Spinner
+            android:id="@+id/spinnerStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:entries="@array/plant_statuses"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Save -->
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Plant"
+            android:backgroundTint="#2E7D32"/>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Namma Hasiru</string>
+
+    <!-- FIX #14: Status options for the spinner in AddPlantActivity -->
+    <string-array name="plant_statuses">
+        <item>Unknown</item>
+        <item>Alive</item>
+        <item>Dead</item>
+    </string-array>
+</resources>
